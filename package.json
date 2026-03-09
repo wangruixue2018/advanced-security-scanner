@@ -1,0 +1,32 @@
+{
+  "name": "advanced-security-scanner",
+  "version": "2.0.0",
+  "description": "🔒 下一代安全扫描工具 - 快速、强大、易用。支持端口扫描、SSL检测、Web安全扫描、目录爆破",
+  "main": "scanner.py",
+  "scripts": {
+    "test": "python3 scanner.py -t 127.0.0.1 --port-scan"
+  },
+  "keywords": [
+    "security",
+    "scanner",
+    "penetration-testing",
+    "vulnerability",
+    "port-scan",
+    "ssl-check",
+    "web-security",
+    "directory-bruteforce"
+  ],
+  "author": "wangruixue2018",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wangruixue2018/advanced-security-scanner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wangruixue2018/advanced-security-scanner/issues"
+  },
+  "homepage": "https://github.com/wangruixue2018/advanced-security-scanner#readme",
+  "engines": {
+    "python": ">=3.7"
+  }
+}
